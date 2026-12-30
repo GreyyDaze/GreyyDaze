@@ -37,4 +37,4 @@ I write about the engineering problems I explore and the decisions behind the th
 
 If you're building agent infrastructure, working on difficult reliability problems, or looking for a product-minded engineer to help ship safe AI features, I'd love to talk.
 
-[LinkedIn](https://www.linkedin.com/in/aminah-rashid/) · [X / Twitter](https://x.com/greyy_daze) · [GitHub](https://github.com/GreyyDaze)
+[LinkedIn](https://www.linkedin.com/in/aminah-rashid/) · [X / Twitter](https://x.com/greyy_daze)
