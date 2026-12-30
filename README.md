@@ -17,7 +17,7 @@ I focus on the hard problems of applied AI: making sure agents behave predictabl
 
 ## Selected Projects
 
-| Project | The Pull | The Build |
+| Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | The Pull | The Build |
 | :--- | :--- | :--- |
 | **[Agent Action Gateway ↗ ](https://github.com/GreyyDaze/agent-action-gateway)** · [Demo ↗ ](https://jumpshare.com/share/0efWjRqlmH2PSqu3apdk) | Real incidents of AI agents deleting production databases with no audit trail (e.g., Replit, PocketOS). | A fail-closed runtime checkpoint enforcing human approval, idempotency, and credential custody before destructive tool calls. |
 | **[Supervised Computer Use ↗ ](https://github.com/GreyyDaze/supervised-computer-use)** · [Demo ↗ ](https://jumpshare.com/share/qZiS6I1XckHbyZEKui5B) | Giving an agent unrestricted OS control is a liability. It needs to be useful, but strictly supervised. Seeing Claude's computer use was the spark to build this boundary. | A macOS-native harness with exclusive `wx` session locks, live Accessibility (AX) tree validation, and a physical `Esc` key hardware interrupt. |
