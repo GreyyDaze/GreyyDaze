@@ -26,13 +26,12 @@ I focus on the hard problems of applied AI: making sure agents behave predictabl
 | **Orbit** · [Client](https://github.com/GreyyDaze/orbit-client) · [Server](https://github.com/GreyyDaze/orbit-server) · [Demo](https://jumpshare.com/share/W7uGFBRNKhuTVYOLQzw8) | Named feedback is often polite, inhibited, and ultimately useless for getting the raw truth. | An anonymous, tactile feedback canvas using ghost IDs and admin secret links, removing login walls to gather uninhibited user feedback. |
 
 ## Writing
-
 I write about the engineering problems I explore and the decisions behind the things I build.
 
-- A runtime checkpoint for AI agents touching real systems · Nov 25
-- Safe desktop control: 8 architectural choices · Dec 26
-- Stopping agents from silencing alarms · Nov 1
-- Text-to-SQL on real-world data: 5 design decisions · Dec 16
+- [A runtime checkpoint for AI agents touching real systems ↗ ](https://x.com/greyy_daze/status/2125580334091940055?spm=a2ty_o01.29997173.0.0.d1a4c921PH0K47) · Nov 25
+- [Safe desktop control: 8 architectural choices ↗ ](https://x.com/greyy_daze/status/2136809739594117323?spm=a2ty_o01.29997173.0.0.d1a4c921PH0K47) · Dec 26
+- [Stopping agents from silencing alarms ↗ ](https://x.com/greyy_daze/status/2116930684845686806?spm=a2ty_o01.29997173.0.0.d1a4c921PH0K47) · Nov 1
+- [Text-to-SQL on real-world data: 5 design decisions ↗ ](https://x.com/greyy_daze/status/2133211802054049952?spm=a2ty_o01.29997173.0.0.d1a4c921PH0K47) · Dec 16
 
 ## Let's connect
 
